@@ -1,4 +1,4 @@
-# CiteRepair
+# TrustRAG
 
 **Diagnose-then-repair citation verification for retrieval-augmented generation (RAG)**
 

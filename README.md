@@ -9,7 +9,7 @@ Undergraduate thesis project · Department of Computer Science & Engineering, Un
 
 > **Status: work in progress (November 2026).** The literature review, design and full pipeline implementation are done, with offline tests. Experiments are running now, and this README does not report any results yet.
 
-📄 **2-page summary for readers:** [docs/CiteRepair_project_summary.pdf](docs/CiteRepair_project_summary.pdf)
+<!--📄 **2-page summary for readers:** [docs/CiteRepair_project_summary.pdf](docs/CiteRepair_project_summary.pdf) -->
 
 ---
 
